@@ -46,6 +46,10 @@ Collection of algorithms with triangle meshes, written in C++ and organized as f
  <img width="300" height="300" alt="lion mesh" src="https://github.com/user-attachments/assets/b85e8056-f3bc-4c2f-aca1-55d85acf4a33" />
 </p>
 
+## Technologies
+* C++
+* Eigen
+
 ## Requirements
 * Visual Studio
 * MeshLab or any other mesh visualizer
