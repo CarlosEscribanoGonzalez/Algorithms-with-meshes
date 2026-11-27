@@ -50,10 +50,6 @@ Collection of algorithms with triangle meshes, written in C++ and organized as f
 * C++
 * Eigen
 
-## Requirements
-* Visual Studio
-* MeshLab or any other mesh visualizer
-
 ## Usage
 * Open any of the `.vcxproj` projects in Visual Studio
 * Run the project (the input mesh can be changed by editing the path in the source code)
