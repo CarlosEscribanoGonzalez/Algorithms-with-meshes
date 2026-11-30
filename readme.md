@@ -3,7 +3,7 @@
 * **Context:** Master's Degree Project
 
 ## Overview
-Collection of algorithms with triangle meshes, written in C++ and organized as four Visual Studio projects. They cover mesh statistics, boundary detection with distance fields, and UV parameterization using barycentric mapping, using Eigen for both dense and sparse linear algebra.
+Collection of algorithms with triangle meshes, written in C++ and organized as four Visual Studio projects. They cover mesh statistics, boundary detection with distance fields, and UV parameterization using barycentric mapping, using [Eigen](https://libeigen.gitlab.io/) for both dense and sparse linear algebra.
 
 ## Projects
 ### Mesh Statistics
