@@ -54,3 +54,6 @@ Collection of algorithms with triangle meshes, written in C++ and organized as f
 * Open any of the `.vcxproj` projects in Visual Studio
 * Run the project (the input mesh can be changed by editing the path in the source code)
 * Open the files generated in the `output` folder in any mesh visualizer to see the results
+
+## Disclaimer
+The base code of these projects was provided by the professor. In each script, the parts I implemented are marked with `TO DO` comments; the rest is included only so the projects can run.
